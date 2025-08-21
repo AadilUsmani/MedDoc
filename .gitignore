@@ -1,4 +1,4 @@
-# Byte-compiled / optimized / DLL files
+# Byte-compiled / optimized / DLL filesCh.Chhut.Chhuta.Chhuta Chhed.Chhuta Chheda.Chhuta Chheda. 
 __pycache__/
 *.py[cod]
 *$py.class
@@ -293,3 +293,8 @@ k8s/
 
 # Netlify
 .netlify/
+
+
+# Project-specific: exclude these two
+medical_doc.py
+medical_doc_chatbot.py
