@@ -1,0 +1,37 @@
+# requirements.txt
+streamlit>=1.28.0
+PyPDF2>=3.0.1
+chromadb>=0.4.15
+openai>=1.3.0
+python-dotenv>=1.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+typing-extensions>=4.8.0
+tiktoken>=0.9.0
+pydantic>=2.4.0
+requests>=2.31.0
+tenacity>=8.2.0
+
+# For enhanced logging and monitoring
+loguru>=0.7.2
+psutil>=5.9.0
+
+# For PDF processing improvements
+pymupdf>=1.23.0  # Alternative to PyPDF2 for better text extraction
+pdfplumber>=0.9.0  # Another PDF processing option
+
+# For data validation and error handling
+marshmallow>=3.20.0
+jsonschema>=4.19.0
+
+# For metrics and monitoring
+prometheus-client>=0.17.0
+
+# For async processing (if needed)
+asyncio
+aiohttp>=3.8.0
+
+# For testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-mock>=3.11.0
